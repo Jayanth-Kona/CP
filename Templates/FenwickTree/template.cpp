@@ -36,6 +36,9 @@ public:
         return sum(r) - (l > 0 ? sum(l - 1) : 0);
     }
 
+    void update(int index , int value){
+        add(index , -query(index , index) + value);
+    }
 };
 
 int main(){
