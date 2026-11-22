@@ -26,11 +26,11 @@ public:
         return Tree[node] = merge(build(node << 1 , low , mid , nums) , build(node << 1 | 1 , mid + 1 , high , nums));
     }
 
-    int query(int node , int low , int high , int ql , int qr){
-        if(low >  qr || high <  ql) return reject();
-        if(low >= ql && high <= qr) return Tree[node];
+    int query(int node , int low , int high , int qL , int qR){
+        if(low >  qR || high <  qL) return reject();
+        if(low >= qL && high <= qR) return Tree[node];
         int mid = (low + high) >> 1;
-        return merge(query(node << 1 , low , mid , ql , qr) , query(node << 1 | 1 , mid + 1 , high , ql , qr));
+        return merge(query(node << 1 , low , mid , qL , qR) , query(node << 1 | 1 , mid + 1 , high , qL , qR));
     }
 
     int update(int node , int low , int high , int index , int val){
