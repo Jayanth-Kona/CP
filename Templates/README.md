@@ -4,6 +4,7 @@
 | Topic | Status |
 |-------|--------|
 | [Bitmask](./Bitmask) | ✅ |
+| [FenwickTree](./FenwickTree) | ✅ |
 | [Geometry](./Geometry) | ⏳️ |
 | [Graphs](./Graphs) | ✅ |
 | [Math](./Math) | ✅ |
