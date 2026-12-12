@@ -1,7 +1,3 @@
-# CP — Competitive Programming
-
-Personal competitive programming archive.
-
 | Folder | What's inside |
 |--------|---------------|
 | [`Problems/`](./Problems/README.md) | Solutions organized by platform |
